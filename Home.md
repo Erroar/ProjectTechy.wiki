@@ -15,3 +15,5 @@ Wanneer ik de matching app gebruik, wil ik een lijst zien met mensen die dezelfd
 Wanneer ik een nieuwe game koop, wil ik deze kunnen toevoegen aan mijn profiel, zodat mijn vrienden kunnen zien dat ik een nieuwe game speel.
 
 Wanneer ik een nieuwe vriend maak die games heeft die ik niet ken, wil ik meer informatie over deze games krijgen, zodat ik kan beslissen of ik de game ook wil kopen.
+
+# Eerste designs
