@@ -22,4 +22,9 @@ Wanneer ik een nieuwe vriend maak die games heeft die ik niet ken, wil ik meer i
 
 # Eerste design paginas
 
+![Scherm1](https://user-images.githubusercontent.com/31957850/156761426-2091570e-dca7-40dc-a98c-085a10353855.png)
+![Home](https://user-images.githubusercontent.com/31957850/156761421-40be78ce-7155-4351-9a31-862d9fcbd85c.png)
+![Gamepage](https://user-images.githubusercontent.com/31957850/156761419-228a1a19-6fd5-4618-919e-1de3215b5d40.png)
+![Profiel](https://user-images.githubusercontent.com/31957850/156761423-76243ff8-0f87-41c6-be3f-06eb5e011f52.png)
+![Tinderpage](https://user-images.githubusercontent.com/31957850/156761428-0aa1022d-a340-4732-b4cb-77856a100d14.png)
 
